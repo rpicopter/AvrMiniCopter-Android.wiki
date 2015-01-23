@@ -4,8 +4,8 @@
     1  - deactivate altitude hold
     2  - activate altitude hole
     3  - not used
-    4/6  - decrease altitude by 0.5m (only works when altitude hold engaged)
-    5/7  - increase altitude by 0.5m (only works when altitude hole engaged)
+    4/6  - decrease altitude by 0.5m (only works when altitude hold is engaged)
+    5/7  - increase altitude by 0.5m (only works when altitude hold is engaged)
     8  - issue flight log save operation
     9  - reset!
     10 - throttle (up/down); yaw (left/right);
