@@ -2,7 +2,7 @@
 
     0  - toggle between auto level and rate controllers
     1  - deactivate altitude hold
-    2  - activate altitude hole
+    2  - activate altitude hold
     3  - not used
     4/6  - decrease altitude by 0.5m (only works when altitude hold is engaged)
     5/7  - increase altitude by 0.5m (only works when altitude hold is engaged)
