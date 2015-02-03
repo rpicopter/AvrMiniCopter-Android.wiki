@@ -1,4 +1,4 @@
-![Buttons map](https://raw.githubusercontent.com/rpicopter/AvrMiniCopter-images/master/images/PS3map.jpg)
+![Buttons map](https://raw.githubusercontent.com/rpicopter/AvrMiniCopter-Android/master/wiki/PS3map.jpg)
 
     0  - toggle between auto level and rate controllers
     1  - deactivate altitude hold
